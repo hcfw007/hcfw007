@@ -8,11 +8,11 @@
 **最近写的 / Recent posts**
 
 <!-- BLOG-POST-LIST:START -->
+- [又到了苦一苦主教练的时候](https://blog.munan.wang/posts/on-carrick-sack-rumor/)
+- [疯狂比赛日](https://blog.munan.wang/posts/on-a-crazy-match-day/)
 - [七轮七分，追平了1989年的最差开局](https://blog.munan.wang/posts/on-26-roses-derby/)
 - [永别了，A畜](https://blog.munan.wang/posts/goodbye-anthropic/)
 - [换掉卡里克，也只会换来下一个咪一鸠样](https://blog.munan.wang/posts/man-utd-september-26/)
-- [从涅槃组翻山出来的iG，又去看世界了](https://blog.munan.wang/posts/ig-nirvana-to-worlds-26/)
-- [写于江泽民诞辰100周年](https://blog.munan.wang/posts/on-jiang-zemin-centenary/)
 <!-- BLOG-POST-LIST:END -->
 
 **项目 / Projects**
