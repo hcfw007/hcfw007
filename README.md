@@ -20,7 +20,7 @@
 
 | 项目 / Project | 一句话 / What it is | 技术 / Stack |
 | :--- | :--- | :--- |
-| **tab-cat** *(本地小玩具，暂未开源 / local only, not open-sourced yet)* | 标签页里住着一只橘猫：开着标签页它就陪你，切走标签页它会想你 / A cat lives in your browser tab — it keeps you company while you're there and misses you when you leave | `HTML` `SVG` `Vanilla JS` |
+| [**BGA-arknova-wechat-notifier**](https://github.com/hcfw007/BGA-arknova-wechat-notifier) | BGA 上玩 Ark Nova，轮到谁就在微信群里 @ 谁：bot 自动盯桌、轮次切换群里 @ 人，全程匿名会话不需要 BGA 账号 / Play Ark Nova on Board Game Arena and the WeChat bot @-mentions whoever's turn it is — anonymous sessions, no BGA account needed | `TypeScript` `Wechaty` `Docker` |
 | [**fsmines**](https://github.com/hcfw007/fsmines) | 把真实磁盘目录当扫雷棋盘的终端游戏，沉睡的文件就是雷，通关出一份清理战报 / A terminal minesweeper played on a real directory, where dormant files are the mines — finish a round and get a cleanup report | `Rust` `TUI` |
 
 **工具箱 / Toolbox**
