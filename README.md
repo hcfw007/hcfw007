@@ -20,7 +20,7 @@
 
 | 项目 / Project | 一句话 / What it is | 技术 / Stack |
 | :--- | :--- | :--- |
-| [**tab-cat**](https://github.com/hcfw007/tab-cat) | 标签页里住着一只橘猫：开着标签页它就陪你，切走标签页它会想你 / A cat lives in your browser tab — it keeps you company while you're there and misses you when you leave | `HTML` `SVG` `Vanilla JS` |
+| **tab-cat** *(本地小玩具，暂未开源 / local only, not open-sourced yet)* | 标签页里住着一只橘猫：开着标签页它就陪你，切走标签页它会想你 / A cat lives in your browser tab — it keeps you company while you're there and misses you when you leave | `HTML` `SVG` `Vanilla JS` |
 | [**fsmines**](https://github.com/hcfw007/fsmines) | 把真实磁盘目录当扫雷棋盘的终端游戏，沉睡的文件就是雷，通关出一份清理战报 / A terminal minesweeper played on a real directory, where dormant files are the mines — finish a round and get a cleanup report | `Rust` `TUI` |
 
 **工具箱 / Toolbox**
