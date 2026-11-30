@@ -35,9 +35,9 @@
 **最近写的 / Recent posts**
 
 <!-- BLOG-POST-LIST:START -->
+- [憋不住气了，我买了台 270K Plus + 5070 Ti 的机器](https://blog.munan.wang/posts/new-pc-270k-plus-5070-ti/)
+- [降级已经不是玩笑了](https://blog.munan.wang/posts/relegation-is-coming/)
+- [黎曼猜想，等了 167 年](https://blog.munan.wang/posts/riemann-hypothesis-proof/)
+- [这回轮到 BLG 捧杯了](https://blog.munan.wang/posts/blg-worlds-26/)
 - [又到了苦一苦主教练的时候](https://blog.munan.wang/posts/on-carrick-sack-rumor/)
-- [疯狂比赛日](https://blog.munan.wang/posts/on-a-crazy-match-day/)
-- [七轮七分，追平了1989年的最差开局](https://blog.munan.wang/posts/on-26-roses-derby/)
-- [永别了，A畜](https://blog.munan.wang/posts/goodbye-anthropic/)
-- [换掉卡里克，也只会换来下一个咪一鸠样](https://blog.munan.wang/posts/man-utd-september-26/)
 <!-- BLOG-POST-LIST:END -->
